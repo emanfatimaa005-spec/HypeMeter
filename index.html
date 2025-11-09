@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Hype Meter - Decentralized Event Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.umd.min.js" type="application/javascript"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Background Elements -->
+        <div class="bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="glass-card">
+            <!-- Header -->
+            <div class="header">
+                <div class="logo">🎯</div>
+                <h1 class="title">✨ Hype Meter</h1>
+                <p class="subtitle">Decentralized Event Feedback</p>
+            </div>
+
+            <!-- Connection Status -->
+            <div class="connection-section">
+                <div id="connectionStatus" class="status-disconnected">
+                    🔌 Connect Wallet to Begin
+                </div>
+                <button id="connectWallet" class="connect-btn">
+                    🦊 Connect MetaMask
+                </button>
+            </div>
+
+            <!-- User Info -->
+            <div id="userInfo" class="user-info hidden">
+                <div class="wallet-address">
+                    <span class="wallet-icon">👛</span>
+                    <span id="userAddress"></span>
+                </div>
+                <div id="votingStatus" class="voting-status">
+                    ❓ Voting status: Checking...
+                </div>
+            </div>
+
+            <!-- Voting Section -->
+            <div id="votingSection" class="voting-section hidden">
+                <h2>🎪 Rate Your Experience</h2>
+                <p class="instruction">How hyped are you about this event?</p>
+                
+                <div class="score-selector">
+                    <div class="score-options">
+                        <div class="score-option" data-score="1">1<br>😴</div>
+                        <div class="score-option" data-score="2">2<br>😕</div>
+                        <div class="score-option" data-score="3">3<br>😐</div>
+                        <div class="score-option" data-score="4">4<br>🙂</div>
+                        <div class="score-option" data-score="5">5<br>😊</div>
+                        <div class="score-option" data-score="6">6<br>🎉</div>
+                        <div class="score-option" data-score="7">7<br>🔥</div>
+                        <div class="score-option" data-score="8">8<br>⚡</div>
+                        <div class="score-option" data-score="9">9<br>🚀</div>
+                        <div class="score-option" data-score="10">10<br>💫</div>
+                    </div>
+                </div>
+
+                <button id="submitVote" class="submit-btn" disabled>
+                    🗳️ Submit Your Hype
+                </button>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <h2>📊 Community Hype</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-value" id="totalParticipants">0</div>
+                        <div class="stat-label">Total Votes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-value" id="averageScore">0</div>
+                        <div class="stat-label">Average Hype</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💯</div>
+                        <div class="stat-value" id="totalHype">0</div>
+                        <div class="stat-label">Total Hype</div>
+                    </div>
+                </div>
+
+                <!-- Hype Meter Visual -->
+                <div class="hype-meter">
+                    <div class="meter-labels">
+                        <span>😴 Low Hype</span>
+                        <span>💫 MAX HYPE</span>
+                    </div>
+                    <div class="meter-bar">
+                        <div id="meterFill" class="meter-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contract Info -->
+            <div class="contract-info">
+                <p>🔗 Contract Address:</p>
+                <a href="https://sepolia.etherscan.io/address/0x1dBbDfAE7aa10FC6fD461A5CbCEaD6579425fa19" 
+                   target="_blank" class="contract-link">
+                   0x1dBbDfAE7aa10FC6fD461A5CbCEaD6579425fa19
+                </a>
+            </div>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="particles">
+            <div class="particle">🎉</div>
+            <div class="particle">✨</div>
+            <div class="particle">⭐</div>
+            <div class="particle">🔥</div>
+            <div class="particle">⚡</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
